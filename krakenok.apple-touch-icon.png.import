@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c6fnw1een6mxc"
-path="res://.godot/imported/krakenok.apple-touch-icon.png-d8540c8d22b1490edef688ea15949a97.ctex"
+uid="uid://4h7lduwqma30"
+path="res://.godot/imported/krakenok.apple-touch-icon.png-062aef3d7a8252cad1ec2b33a29da6a8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build_web/krakenok-web/krakenok-web/krakenok.apple-touch-icon.png"
-dest_files=["res://.godot/imported/krakenok.apple-touch-icon.png-d8540c8d22b1490edef688ea15949a97.ctex"]
+source_file="res://build_web/krakenok.apple-touch-icon.png"
+dest_files=["res://.godot/imported/krakenok.apple-touch-icon.png-062aef3d7a8252cad1ec2b33a29da6a8.ctex"]
 
 [params]
 
