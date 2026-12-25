@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://b41lt0duarkrd"
-path="res://.godot/imported/krakenok.144x144.png-4f30091fd0da71ea0697781ff334efc3.ctex"
+uid="uid://dro7r47l8mge1"
+path="res://.godot/imported/krakenok.144x144.png-43f3b05eaf8dc71e3c3956924944d92d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://build_web/krakenok-web/krakenok-web/krakenok.144x144.png"
-dest_files=["res://.godot/imported/krakenok.144x144.png-4f30091fd0da71ea0697781ff334efc3.ctex"]
+source_file="res://build_web/krakenok.144x144.png"
+dest_files=["res://.godot/imported/krakenok.144x144.png-43f3b05eaf8dc71e3c3956924944d92d.ctex"]
 
 [params]
 
