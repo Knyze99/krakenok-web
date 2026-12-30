@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798616864|1668705297';
+const CACHE_VERSION = '1798658277|26296568262';
 /** @type {string} */
 const CACHE_PREFIX = 'Кракёнок: Рыбалк-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
